@@ -1,0 +1,20 @@
+[project]
+name = "onepager-agent"
+version = "1.0.0"
+description = "CLI agent that turns a rough product brief into a structured, decision-ready one-pager"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Aakash Varshney" }]
+keywords = ["product-management", "cli", "llm", "agent", "specification"]
+dependencies = []
+
+[project.optional-dependencies]
+llm = ["openai>=1.0", "anthropic>=0.25"]
+
+[project.scripts]
+onepager = "onepager.cli:main"
+
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
